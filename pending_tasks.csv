@@ -1,7 +1,0 @@
-Customer Message,AI Response,Assigned Task,Status
-I want a refund,"Category: Refund
-Price: Not applicable (no specific product mentioned)
-Customer Reply: Hello! I understand you are looking for a refund. To help you with this, could you please provide your order number and the name of the product you would like to return? Once I have this information, I will be happy to assist you further.",Refund Follow-up,Pending
-1. Where is my order?,"Category: Order
-Price: Not applicable
-Customer Reply: Hello! I would be happy to help you check the status of your order. To assist you further, could you please provide your order number and the email address used at checkout?",Order Follow-up,Pending
